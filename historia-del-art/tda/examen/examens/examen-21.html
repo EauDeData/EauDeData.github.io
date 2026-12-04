@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Examen 21 · Teoria de l'Art</title><style>
+:root{--bg:#f7f7f4;--card:#fff;--ink:#1d1d1b;--mute:#666;--line:#ddd;--ok:#1f7a3a;--okbg:#e4f3e8;--ko:#b3261e;--kobg:#fbe5e3;--acc:#2a3a8f}
+@media (prefers-color-scheme:dark){:root{--bg:#1a1a19;--card:#242423;--ink:#ecece8;--mute:#a5a59f;--line:#3a3a38;--ok:#7fd39a;--okbg:#1e3626;--ko:#f29a92;--kobg:#3d2220;--acc:#9fb0ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Georgia,"Palatino Linotype",serif}
+main{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:24px;margin:8px 0 2px}
+.sub{color:var(--mute);margin:0 0 16px;font-size:14px}
+nav{display:flex;gap:12px;flex-wrap:wrap;font-size:14px;margin-bottom:8px}
+a{color:var(--acc)}
+.score{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);font-weight:bold;z-index:1}
+.q{background:var(--card);border:1px solid var(--line);padding:14px 14px 10px;margin:14px 0}
+.q h2{font-size:16px;margin:0 0 10px;font-weight:bold}
+.q .tag{display:block;font-size:12px;color:var(--mute);font-weight:normal;margin-bottom:4px}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 11px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;cursor:pointer}
+.opt:hover:not(.done){border-color:var(--acc)}
+.opt.done{cursor:default}
+.ent{border-bottom:1px dotted var(--acc);cursor:help}
+.ent.off{border-bottom:0;cursor:inherit}
+#tip{position:fixed;display:none;z-index:10;max-width:340px;background:var(--card);color:var(--ink);border:1px solid var(--acc);padding:8px 10px;font-size:14px;line-height:1.4;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+#tip .tt{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+#tip b{display:block;margin:1px 0 3px}
+.opt.ok{background:var(--okbg);border-color:var(--ok);color:var(--ink)}
+.opt.ko{background:var(--kobg);border-color:var(--ko);color:var(--ink)}
+.fb{margin:8px 0 2px;font-size:15px}
+.fb.ok{color:var(--ok)} .fb.ko{color:var(--ko)}
+.why{color:var(--mute);font-size:14px;margin-top:2px}
+textarea{width:100%;min-height:180px;font:inherit;padding:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+button.main{font:inherit;padding:8px 14px;border:1px solid var(--acc);background:transparent;color:var(--acc);cursor:pointer;margin-top:8px}
+.keys{display:none;margin-top:10px}
+.final{font-size:18px;font-weight:bold;margin-top:20px}
+</style></head>
+<body><main>
+<nav><a href="index.html">Tots els exàmens</a><a href="examen-20.html">← Examen 20</a><a href="examen-22.html">Examen 22 →</a><a href="#" onclick="location.reload();return false">Torna a començar</a></nav>
+<h1>Examen de pràctica 21</h1>
+<p class="sub">Teoria de l'Art · 20 preguntes tipus test (no resten) i un tema per desenvolupar. Preguntes tretes dels apunts.</p>
+<p class="sub">Passa el ratolí (o toca) per sobre dels noms <span class="ent" style="cursor:inherit">subratllats</span> per veure'n el context dels apunts: autors, obres, llibres, institucions… Els noms de les opcions, i els que donarien la resposta, s'activen quan contestes.</p>
+<div class="score" id="score"></div>
+<div id="qs"></div>
+<div class="final" id="final"></div>
+<section class="q"><h2><span class="tag">Tema per desenvolupar</span><span id="essayq"></span></h2>
+<p class="sub">Posa exemples d'obres d'art de dins o de fora dels apunts.</p>
+<textarea placeholder="Escriu aquí el teu esquema o la teva resposta…"></textarea>
+<button class="main" id="show">Mostra els punts clau dels apunts</button>
+<ul class="keys" id="keys"></ul></section>
+</main>
+<div id="tip" role="tooltip"></div>
+<script type="application/json" id="d">{"qs": [{"sec": "Anàlisi formal", "q": ["Què és la prominència?"], "lock": [], "opts": [["Que els elements estiguin compensats"], ["La importància d'un element respecte als altres, el focus d'atenció"], ["La porció que sobresurt"], ["La diagonal de la composició"]], "ok": 1, "why": ""}, {"sec": "Antiguitat tardana i Edat Mitjana", "q": ["Quina va ser la primera reacció dels pensadors cristians cap a les imatges?"], "lock": [], "opts": [["La finalitat didàctica"], ["La intolerància"], ["La indiferència"], ["L'entusiasme"]], "ok": 1, "why": ""}, {"sec": "Renaixement", "q": ["Quin material lleuger va fer servir ", ["Brunelleschi", "Filippo Brunelleschi"], " per reduir el pes?"], "lock": [], "opts": [["Maons"], ["Bronze"], ["Fusta"], ["Marbre"]], "ok": 0, "why": ""}, {"sec": "Egipte faraònic", "q": ["Per què ", ["Ptah", "Ptah"], " és el patró dels artesans?"], "lock": ["Ptah"], "opts": [["Perquè va construir les piràmides"], ["Perquè pagava els tallers"], ["Perquè era el déu de la bellesa"], ["Perquè els artesans segueixen el mateix procés: pensar, verbalitzar i materialitzar"]], "ok": 3, "why": ""}, {"sec": "Grècia i Roma", "q": ["Per als ", ["sofistes", "Sofistes"], ", una cosa era bella si…"], "lock": ["Sofistes"], "opts": [["era útil"], ["tenia proporcions numèriques"], ["generava plaer als sentits"], ["revelava l'ordre diví"]], "ok": 2, "why": ""}, {"sec": "Cultura de masses", "q": ["Què és l'apropiació?"], "lock": [], "opts": [["Atribuir una obra a un autor"], ["Comprar una obra"], ["Copiar els antics a l'acadèmia"], ["Fer servir una imatge existent per fer una obra nova"]], "ok": 3, "why": ""}, {"sec": "Renaixement", "q": ["Per a què servia la doble closca de la cúpula de ", ["Brunelleschi", "Filippo Brunelleschi"], "?"], "lock": [], "opts": [["Per decorar l'interior"], ["Per fer-hi entrar llum"], ["Per fer-la més pesada"], ["La cúpula interna redueix el diàmetre que s'ha de cobrir"]], "ok": 3, "why": ""}, {"sec": "Antiguitat tardana i Edat Mitjana", "q": ["Què havia de demostrar l'examen de mestratge?"], "lock": [], "opts": [["Que es podia produir una obra pròpia de la disciplina"], ["Que es coneixia el Trivium"], ["Que es tenia un mecenes"], ["Que se sabia llatí"]], "ok": 0, "why": ""}, {"sec": "Anàlisi formal", "q": ["Com entén ", ["Wölfflin", "Heinrich Wölfflin"], " l'estil?"], "lock": [], "opts": [["Com el valor epistèmic"], ["Com la personalitat de l'artista"], ["Com el que defineix un període històric"], ["Com la manera de configurar l'obra: el pas de la idea al material"]], "ok": 3, "why": ""}, {"sec": "Egipte faraònic", "q": ["Com es feien les quadrícules a les parets?"], "lock": [], "opts": [["Amb cordills clavats"], ["No n'hi havia a les parets"], ["Pintades amb pigment vermell"], ["Incises amb un punxó"]], "ok": 3, "why": ""}, {"sec": "Acadèmies i belles arts", "q": ["On s'origina la ", ["querella dels antics i els moderns", "Querella dels antics i els moderns"], "?"], "lock": ["Querella dels antics i els moderns"], "opts": [["En l'arquitectura"], ["A la música"], ["A l'Església"], ["En la literatura"]], "ok": 3, "why": ""}, {"sec": "Acadèmies i belles arts", "q": ["Quin pintor de la cort formalitza i regula l'aprenentatge a l'acadèmia francesa?"], "lock": [], "opts": [[["Joshua Reynolds", "Joshua Reynolds"]], [["André Félibien", "André Félibien"]], [["Charles Le Brun", "Charles Le Brun"]], [["Charles Perrault", "Charles Perrault"]]], "ok": 2, "why": ""}, {"sec": "Què fa que una cosa sigui art", "q": [["Not Pollock", "Not Pollock"], ", de ", ["Mike Bidlo", "Mike Bidlo"], ", apareix com a exemple de…"], "lock": [], "opts": [["crítica"], ["individualitat expressiva"], ["novetat o creativitat"], ["saturació emocional"]], "ok": 2, "why": ""}, {"sec": "Mercat, museu, cànon i exclusions", "q": ["Quin d'aquests NO és un dels tres factors que condicionen la interpretació?"], "lock": [], "opts": [["Com es presenta al públic"], ["La importància en la història de l'art"], ["Qui l'identifica com a obra d'art"], ["El preu de l'obra"]], "ok": 3, "why": ""}, {"sec": "Anàlisi iconogràfica i iconològica", "q": ["En quin any va publicar ", ["Panofsky", "Erwin Panofsky"], " ", ["Studies in Iconology", "Studies in Iconology"], "?"], "lock": ["Erwin Panofsky", "Studies in Iconology"], "opts": [["1971"], ["1915"], ["1893"], ["1939"]], "ok": 3, "why": ""}, {"sec": "Renaixement", "q": ["Quin d'aquests NO és un dels tres requisits de ", ["Ghiberti", "Lorenzo Ghiberti"], "?"], "lock": ["Lorenzo Ghiberti"], "opts": [["El talent natural"], ["Els coneixements tècnics i teòrics"], ["L'habilitat manual"], ["La bellesa"]], "ok": 3, "why": ""}, {"sec": "Grècia i Roma", "q": ["Com provoquen emocions les arts mimètiques?"], "lock": [], "opts": [["Per la recitació ritual"], ["Per la seva utilitat"], ["Per les proporcions numèriques"], ["Per la semblança amb la realitat"]], "ok": 3, "why": ""}, {"sec": "Índia", "q": ["En quin manuscrit es recull la teoria del rasa?"], "lock": [], "opts": [[["Nāṭyaśāstra", "Nāṭyaśāstra"]], [["Kitabkhana", "Kitabkhana"]], [["Guhua pinlu", "Guhua pinlu"]], [["Ragamala", "Ragamala"]]], "ok": 0, "why": ""}, {"sec": "Què fa que una cosa sigui art", "q": ["Per què la ", ["Inert Gas Series", "Inert Gas Series"], " de ", ["Robert Barry", "Robert Barry"], " és una «obra sense estil»?"], "lock": [], "opts": [["No té característiques formals que permetin identificar l'artista"], ["La va fer un col·lectiu"], ["És una còpia d'una altra obra"], ["L'artista la va esborrar"]], "ok": 0, "why": "Gasos nobles que ni interaccionen ni tenen color ni olor."}, {"sec": "Què fa que una cosa sigui art", "q": ["Qui va escriure ", ["La mort de l'autor", "La mort de l'autor"], "?"], "lock": ["La mort de l'autor"], "opts": [[["Arthur Danto", "Arthur Danto"]], [["Michel Foucault", "Michel Foucault"]], [["Roland Barthes", "Roland Barthes"]], [["Jerrold Levinson", "Jerrold Levinson"]]], "ok": 2, "why": ""}], "essay": {"q": ["Segons ", ["Félibien", "André Félibien"], ", com afecta la jerarquia dels gèneres a la pintura de paisatge?"], "keys": [["Criteris des del 1667, publicats el 1668, a les acadèmies franceses."], ["Pintura d'història (religiosa, mitològica, històrica) per sobre: accions complexes, emocions, idees morals."], ["Retrat, nu, gènere, natura morta i paisatge: complexitats intel·lectuals menors."], ["Les acadèmies estableixen jerarquies i criteris de judici."]]}, "gl": {"André Félibien": {"t": "Persona", "n": "André Félibien", "d": "Jerarquia dels gèneres (criteris des del 1667, publicats el 1668): la pintura d'història al capdamunt."}, "Arthur Danto": {"t": "Persona", "n": "Arthur Danto", "d": "Teòric associat a la condició de context artístic."}, "Charles Le Brun": {"t": "Persona", "n": "Charles Le Brun", "d": "Pintor de la cort que dirigeix l'acadèmia francesa i formalitza l'aprenentatge."}, "Charles Perrault": {"t": "Persona", "n": "Charles Perrault", "d": "Defensa els moderns a la querella. El segle de Lluís XIV (1687) i El gabinet de les belles arts (1690)."}, "Erwin Panofsky": {"t": "Persona", "n": "Erwin Panofsky", "d": "Sistematitza l'anàlisi a Studies in Iconology (1939): tres nivells de significat."}, "Filippo Brunelleschi": {"t": "Persona", "n": "Filippo Brunelleschi", "d": "Arquitecte; la cúpula de Santa Maria del Fiore (1420). Biografiat per Manetti; Vasari el posa a la 2a etapa."}, "Guhua pinlu": {"t": "Llibre / tractat", "n": "Guhua pinlu", "d": "Tractat de Xie He (Xina, s. V–VI): Registre de la classificació dels pintors antics."}, "Heinrich Wölfflin": {"t": "Persona", "n": "Heinrich Wölfflin", "d": "Conceptes fonamentals de la història de l'art (principis del s. XX): cinc parelles de conceptes contraposats."}, "Inert Gas Series": {"t": "Obra", "n": "Inert Gas Series", "d": "Performance de Robert Barry: va dispersar gasos inerts per l'atmosfera, sense color ni olor."}, "Jerrold Levinson": {"t": "Persona", "n": "Jerrold Levinson", "d": "Teòric associat a la condició de context artístic."}, "Joshua Reynolds": {"t": "Persona", "n": "Joshua Reynolds", "d": "Discursos. A classe: «segur que surt a l'examen»."}, "Kitabkhana": {"t": "Institució", "n": "Kitabkhana", "d": "Acadèmia de pintura de l'Índia mogol (s. XVI–XVII). Tenia 150 artistes."}, "La mort de l'autor": {"t": "Text", "n": "La mort de l'autor", "d": "Text de Roland Barthes, a la condició d'autoria artística."}, "Lorenzo Ghiberti": {"t": "Persona", "n": "Lorenzo Ghiberti", "d": "I commentarii: tota producció artística requereix habilitat manual, talent natural i coneixements."}, "Michel Foucault": {"t": "Persona", "n": "Michel Foucault", "d": "Teòric. Què és un autor? Als apunts, sota la condició d'autoria artística."}, "Mike Bidlo": {"t": "Persona", "n": "Mike Bidlo", "d": "Artista. Not Pollock."}, "Not Pollock": {"t": "Obra", "n": "Not Pollock", "d": "Obra de Mike Bidlo. A classe es va posar al costat d'un Pollock (quina és quina, per confirmar)."}, "Nāṭyaśāstra": {"t": "Llibre / tractat", "n": "Nāṭyaśāstra", "d": "Manuscrit de l'Índia (s. II aC) concebut per Bharata, on es recull la teoria del rasa."}, "Ptah": {"t": "Divinitat", "n": "Ptah", "d": "Déu creador de la teologia memfita: pensa (cor), verbalitza (llengua) i materialitza (mans). Patró dels artesans."}, "Querella dels antics i els moderns": {"t": "Esdeveniment", "n": "Querella dels antics i els moderns", "d": "Debat sorgit en la literatura: eren millors els artistes antics que els moderns? Boileau contra Perrault."}, "Ragamala": {"t": "Gènere", "n": "Ragamala", "d": "Gènere de pintura de l'Índia: «garlanda de ragues (melodies)». Pinta melodies codificades en forma d'emoció."}, "Robert Barry": {"t": "Persona", "n": "Robert Barry", "d": "Artista. Inert Gas Series (gasos nobles alliberats a l'atmosfera) i Telepathic Piece (1969)."}, "Roland Barthes": {"t": "Persona", "n": "Roland Barthes", "d": "Teòric. La mort de l'autor. Als apunts, sota la condició d'autoria artística."}, "Sofistes": {"t": "Grup / escola", "n": "Sofistes", "d": "Una cosa és bella si genera plaer als sentits."}, "Studies in Iconology": {"t": "Llibre / tractat", "n": "Studies in Iconology", "d": "Obra de Panofsky (1939): preiconogràfic, iconogràfic i iconològic."}}}</script>
+<script>
+const D=JSON.parse(document.getElementById('d').textContent);
+let done=0,good=0;const total=D.qs.length;
+const sc=document.getElementById('score'),fin=document.getElementById('final');
+function upd(){sc.textContent=`Encerts: ${good} / ${done} contestades (de ${total})`;
+ if(done===total){fin.textContent=`Resultat: ${good} de ${total} (${Math.round(good*10/total*10)/10} sobre 10). El test no resta.`}}
+// Context on hover (or tap) for the named entities. Entities that would give the answer away stay off until you answer.
+const tip=document.getElementById('tip');let pinned=null;
+function showTip(el){const g=D.gl[el.dataset.k];tip.replaceChildren();
+ const t=document.createElement('div');t.className='tt';t.textContent=g.t;const b=document.createElement('b');b.textContent=g.n;
+ const d=document.createElement('div');d.textContent=g.d;tip.append(t,b,d);tip.style.display='block';
+ const r=el.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
+ tip.style.left=Math.max(8,Math.min(r.left,innerWidth-w-8))+'px';
+ tip.style.top=(r.bottom+6+h>innerHeight-8?Math.max(8,r.top-h-6):r.bottom+6)+'px';}
+function hideTip(){tip.style.display='none';pinned=null;}
+document.addEventListener('mouseover',e=>{const el=e.target.closest('.ent:not(.off)');if(el)showTip(el);});
+document.addEventListener('mouseout',e=>{if(e.target.closest('.ent')&&!pinned)tip.style.display='none';});
+document.addEventListener('click',e=>{const el=e.target.closest('.ent:not(.off)');if(el){showTip(el);pinned=el;}else hideTip();});
+addEventListener('scroll',hideTip,{passive:true});
+function render(parent,segs,off){segs.forEach(s=>{if(typeof s==='string'){parent.append(s);return;}
+ const el=document.createElement('span');el.className='ent'+(off(s[1])?' off':'');el.dataset.k=s[1];el.textContent=s[0];parent.append(el);});}
+const plain=segs=>segs.map(s=>typeof s==='string'?s:s[0]).join('');
+const list=document.getElementById('qs');
+D.qs.forEach((x,n)=>{
+ const box=document.createElement('section');box.className='q';
+ const h=document.createElement('h2');const t=document.createElement('span');t.className='tag';t.textContent=`${n+1}. ${x.sec}`;
+ h.append(t);render(h,x.q,k=>x.lock.includes(k));box.append(h);
+ const fb=document.createElement('div');let answered=false;
+ const btns=x.opts.map((o,i)=>{const b=document.createElement('button');b.className='opt';b.append(`${'abcd'[i]}) `);render(b,o,()=>true);
+  b.onclick=()=>{if(answered)return;answered=true;btns.forEach(z=>z.classList.add('done'));done++;
+   box.querySelectorAll('.ent.off').forEach(z=>z.classList.remove('off'));
+   if(i===x.ok){good++;b.classList.add('ok');fb.className='fb ok';fb.textContent='Correcte!';}
+   else{b.classList.add('ko');btns[x.ok].classList.add('ok');fb.className='fb ko';fb.textContent=`Incorrecte. La correcta era la ${'abcd'[x.ok]}) ${plain(x.opts[x.ok])}`;}
+   if(x.why){const w=document.createElement('div');w.className='why';w.textContent=x.why;fb.append(w);}
+   upd();};box.append(b);return b;});
+ box.append(fb);list.append(box);});
+render(document.getElementById('essayq'),D.essay.q,()=>false);
+const ul=document.getElementById('keys');D.essay.keys.forEach(k=>{const li=document.createElement('li');render(li,k,()=>false);ul.append(li);});
+document.getElementById('show').onclick=e=>{ul.style.display='block';e.target.remove();};
+upd();
+</script>
+</body></html>

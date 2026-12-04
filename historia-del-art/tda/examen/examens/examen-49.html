@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Examen 49 · Teoria de l'Art</title><style>
+:root{--bg:#f7f7f4;--card:#fff;--ink:#1d1d1b;--mute:#666;--line:#ddd;--ok:#1f7a3a;--okbg:#e4f3e8;--ko:#b3261e;--kobg:#fbe5e3;--acc:#2a3a8f}
+@media (prefers-color-scheme:dark){:root{--bg:#1a1a19;--card:#242423;--ink:#ecece8;--mute:#a5a59f;--line:#3a3a38;--ok:#7fd39a;--okbg:#1e3626;--ko:#f29a92;--kobg:#3d2220;--acc:#9fb0ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Georgia,"Palatino Linotype",serif}
+main{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:24px;margin:8px 0 2px}
+.sub{color:var(--mute);margin:0 0 16px;font-size:14px}
+nav{display:flex;gap:12px;flex-wrap:wrap;font-size:14px;margin-bottom:8px}
+a{color:var(--acc)}
+.score{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);font-weight:bold;z-index:1}
+.q{background:var(--card);border:1px solid var(--line);padding:14px 14px 10px;margin:14px 0}
+.q h2{font-size:16px;margin:0 0 10px;font-weight:bold}
+.q .tag{display:block;font-size:12px;color:var(--mute);font-weight:normal;margin-bottom:4px}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 11px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;cursor:pointer}
+.opt:hover:not(.done){border-color:var(--acc)}
+.opt.done{cursor:default}
+.ent{border-bottom:1px dotted var(--acc);cursor:help}
+.ent.off{border-bottom:0;cursor:inherit}
+#tip{position:fixed;display:none;z-index:10;max-width:340px;background:var(--card);color:var(--ink);border:1px solid var(--acc);padding:8px 10px;font-size:14px;line-height:1.4;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+#tip .tt{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+#tip b{display:block;margin:1px 0 3px}
+.opt.ok{background:var(--okbg);border-color:var(--ok);color:var(--ink)}
+.opt.ko{background:var(--kobg);border-color:var(--ko);color:var(--ink)}
+.fb{margin:8px 0 2px;font-size:15px}
+.fb.ok{color:var(--ok)} .fb.ko{color:var(--ko)}
+.why{color:var(--mute);font-size:14px;margin-top:2px}
+textarea{width:100%;min-height:180px;font:inherit;padding:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+button.main{font:inherit;padding:8px 14px;border:1px solid var(--acc);background:transparent;color:var(--acc);cursor:pointer;margin-top:8px}
+.keys{display:none;margin-top:10px}
+.final{font-size:18px;font-weight:bold;margin-top:20px}
+</style></head>
+<body><main>
+<nav><a href="index.html">Tots els exàmens</a><a href="examen-48.html">← Examen 48</a><a href="examen-50.html">Examen 50 →</a><a href="#" onclick="location.reload();return false">Torna a començar</a></nav>
+<h1>Examen de pràctica 49</h1>
+<p class="sub">Teoria de l'Art · 20 preguntes tipus test (no resten) i un tema per desenvolupar. Preguntes tretes dels apunts.</p>
+<p class="sub">Passa el ratolí (o toca) per sobre dels noms <span class="ent" style="cursor:inherit">subratllats</span> per veure'n el context dels apunts: autors, obres, llibres, institucions… Els noms de les opcions, i els que donarien la resposta, s'activen quan contestes.</p>
+<div class="score" id="score"></div>
+<div id="qs"></div>
+<div class="final" id="final"></div>
+<section class="q"><h2><span class="tag">Tema per desenvolupar</span><span id="essayq"></span></h2>
+<p class="sub">Posa exemples d'obres d'art de dins o de fora dels apunts.</p>
+<textarea placeholder="Escriu aquí el teu esquema o la teva resposta…"></textarea>
+<button class="main" id="show">Mostra els punts clau dels apunts</button>
+<ul class="keys" id="keys"></ul></section>
+</main>
+<div id="tip" role="tooltip"></div>
+<script type="application/json" id="d">{"qs": [{"sec": "Egipte faraònic", "q": ["Quin és l'indici «més col·lateral» de l'estatus dels artistes egipcis?"], "lock": [], "opts": [["Les piràmides"], ["Les inscripcions autobiogràfiques"], ["Els tallers"], ["Les categories artesanals dels textos"]], "ok": 3, "why": ""}, {"sec": "Què fa que una cosa sigui art", "q": ["Com es diu la teoria de ", ["Dutton", "Denis Dutton"], "?"], "lock": ["Denis Dutton"], "opts": [["Teoria del cúmul"], ["Teoria transcultural"], ["Teoria del rasa"], ["Teoria institucional"]], "ok": 1, "why": ""}, {"sec": "Acadèmies i belles arts", "q": ["Qui va publicar l'", ["Enciclopèdia metòdica de les belles arts", "Enciclopèdia metòdica de les belles arts"], "?"], "lock": ["Enciclopèdia metòdica de les belles arts"], "opts": [[["Levesque i Watelet", "Levesque i Watelet"]], [["Batteux", "Charles Batteux"]], [["Joshua Reynolds", "Joshua Reynolds"]], [["Diderot i d'Alembert", "Diderot i d'Alembert"]]], "ok": 0, "why": ""}, {"sec": "Renaixement", "q": ["Quants caps mesura l'home a l'", ["home de Vitruvi", "Home de Vitruvi"], " de ", ["Leonardo", "Leonardo da Vinci"], "?"], "lock": ["Home de Vitruvi"], "opts": [["Set"], ["Divuit"], ["Deu"], ["Vuit"]], "ok": 3, "why": "Abans era 1/7; ara el cap és 1/8."}, {"sec": "Què fa que una cosa sigui art", "q": ["La ", ["kitabkhana", "Kitabkhana"], " era l'acadèmia de pintura de…"], "lock": ["Kitabkhana"], "opts": [["l'", ["Índia mogol", "Índia mogol"], " (s. XVI–XVII)"], ["la ", ["Xina Song", "Xina Song"]], ["l'Egipte faraònic"], ["l'", ["Imperi otomà", "Imperi otomà"]]], "ok": 0, "why": "Tenia 150 artistes."}, {"sec": "Índia", "q": ["Quina alternativa a la ", ["ragamala", "Ragamala"], " esmenten els apunts per representar una melodia?"], "lock": [], "opts": [["Una dansa"], ["Una escultura"], ["Una partitura"], ["Un poema"]], "ok": 2, "why": ""}, {"sec": "Anàlisi formal", "q": ["Com entén ", ["Wölfflin", "Heinrich Wölfflin"], " l'estil?"], "lock": [], "opts": [["Com la manera de configurar l'obra: el pas de la idea al material"], ["Com la personalitat de l'artista"], ["Com el valor epistèmic"], ["Com el que defineix un període històric"]], "ok": 0, "why": ""}, {"sec": "Mercat, museu, cànon i exclusions", "q": ["Com es fa una atribució, segons els apunts?"], "lock": [], "opts": [["Per votació d'experts"], ["Pel preu de mercat"], ["Per la signatura"], ["Per comparació de tècniques, materials i maneres de representar, i amb indicis documentals"]], "ok": 3, "why": ""}, {"sec": "Egipte faraònic", "q": ["Què passava al cor, segons la teologia memfita?"], "lock": [], "opts": [["El judici dels morts"], ["La concepció intel·lectual: pensar"], ["La materialització"], ["La verbalització"]], "ok": 1, "why": ""}, {"sec": "Cultura de masses", "q": ["Quin exemple d'especificitat del mitjà donen els apunts?"], "lock": [], "opts": [["L'escultura: té volum"], ["La pintura: el suport és pla"], ["El cinema: la imatge es mou"], ["La ràdio: només hi ha so"]], "ok": 1, "why": ""}, {"sec": "Anàlisi iconogràfica i iconològica", "q": ["Què requereix la interpretació iconogràfica?"], "lock": [], "opts": [["Només mirar l'obra"], ["Mesurar les proporcions"], ["Conèixer la història i les tradicions figuratives d'una cultura"], ["Conèixer el preu de l'obra"]], "ok": 2, "why": ""}, {"sec": "Antiguitat tardana i Edat Mitjana", "q": ["On es troben les imatges jueves més antigues?"], "lock": [], "opts": [["A ", ["Udine", "Udine"]], ["A les catacumbes de Roma"], ["A la ", ["sinagoga de Dura Europos", "Dura Europos"], ", a Síria"], ["A Alexandria"]], "ok": 2, "why": ""}, {"sec": "Grècia i Roma", "q": ["Com entenien l'art els antics grecs i romans?"], "lock": [], "opts": [["Com a bellesa pura"], ["Com a revelació de l'ordre diví"], ["Com a expressió de sentiments"], ["Com a poiesis: qualsevol activitat de producció"]], "ok": 3, "why": ""}, {"sec": "Renaixement", "q": ["Per què pintura i escultura són iguals per a ", ["Miquel Àngel", "Miquel Àngel"], "?"], "lock": ["Miquel Àngel"], "opts": [["Perquè comparteixen la mateixa base intel·lectual: el disegno"], ["Perquè totes dues són servils"], ["Perquè les ensenyen els gremis"], ["Perquè totes dues imiten la natura"]], "ok": 0, "why": ""}, {"sec": "Antiguitat tardana i Edat Mitjana", "q": ["Què assumeix la interpretació tipològica?"], "lock": [], "opts": [["Que l'Antic Testament anticipa personatges i fets del Nou"], ["Que l'art imita la natura"], ["Que les imatges s'han d'adorar"], ["Que el Nou Testament corregeix l'Antic"]], "ok": 0, "why": ""}, {"sec": "Renaixement", "q": ["Amb quin moviment cultural apareixen els canvis del Renaixement?"], "lock": [], "opts": [["L'escolàstica"], ["La querella"], ["L'humanisme"], ["El racionalisme"]], "ok": 2, "why": ""}, {"sec": "Anàlisi formal", "q": ["Quin artista posen els apunts com a exemple de claredat absoluta?"], "lock": [], "opts": [[["Dürer", "Albrecht Dürer"]], [["Masaccio", "Masaccio"]], [["Rembrandt", "Rembrandt"]], [["Leonardo", "Leonardo da Vinci"]]], "ok": 0, "why": "Fa molt explícita l'anatomia i fins i tot el pèl dels animals."}, {"sec": "Què fa que una cosa sigui art", "q": [["Rhythm 0", "Rhythm 0"], ", de ", ["Marina Abramović", "Marina Abramović"], ", és als apunts l'exemple de quin element de ", ["Dutton", "Denis Dutton"], "?"], "lock": [], "opts": [["Imaginació"], ["Plaer estètic"], ["Estil"], ["Virtuosisme"]], "ok": 1, "why": "És una obra molt desagradable."}, {"sec": "Grècia i Roma", "q": ["Per als ", ["sofistes", "Sofistes"], ", una cosa era bella si…"], "lock": ["Sofistes"], "opts": [["generava plaer als sentits"], ["era útil"], ["tenia proporcions numèriques"], ["revelava l'ordre diví"]], "ok": 0, "why": ""}, {"sec": "Acadèmies i belles arts", "q": ["Qui estableix una jerarquia dels gèneres artístics?"], "lock": [], "opts": [[["Jean-Baptiste Du Bos", "Jean-Baptiste Du Bos"]], [["Charles Batteux", "Charles Batteux"]], [["Charles Le Brun", "Charles Le Brun"]], [["André Félibien", "André Félibien"]]], "ok": 3, "why": ""}], "essay": {"q": ["Segons ", ["sant Gregori el Gran", "Sant Gregori el Gran"], ", com afecta la finalitat didàctica a les primeres imatges cristianes?"], "keys": [["Primer, intolerància: l'", ["Èxode", "Èxode"], " i els ídols; ", ["Climent d'Alexandria", "Climent d'Alexandria"], "."], ["Gir quan el cristianisme es pot expandir."], ["Catacumbes i sarcòfags; difondre els dogmes."], ["Adorar no és comunicar; ", ["Bon Pastor", "Bon Pastor"], " i interpretació tipològica (", ["Jonàs", "Jonàs"], ")."]]}, "gl": {"Albrecht Dürer": {"t": "Persona", "n": "Albrecht Dürer", "d": "Autoretrat que reivindica l'estatus dels pintors; Els quatre llibres de les proporcions humanes; Adam i Eva."}, "André Félibien": {"t": "Persona", "n": "André Félibien", "d": "Jerarquia dels gèneres (criteris des del 1667, publicats el 1668): la pintura d'història al capdamunt."}, "Bon Pastor": {"t": "Iconografia", "n": "Bon Pastor", "d": "Crist com a jove amb un corder a les espatlles, envoltat d'ovelles. Deriva del kriophoros i de la humanitas."}, "Charles Batteux": {"t": "Persona", "n": "Charles Batteux", "d": "Les belles arts reduïdes a un mateix principi (1746): ofici, belles arts i arts mixtes."}, "Charles Le Brun": {"t": "Persona", "n": "Charles Le Brun", "d": "Pintor de la cort que dirigeix l'acadèmia francesa i formalitza l'aprenentatge."}, "Climent d'Alexandria": {"t": "Persona", "n": "Climent d'Alexandria", "d": "Pare de l'Església. Defensa el rebuig de les arts mimètiques com a pràctica pagana."}, "Denis Dutton": {"t": "Persona", "n": "Denis Dutton", "d": "Teoria transcultural: 12 elements que, segons ell, apareixen a l'art de totes les cultures."}, "Diderot i d'Alembert": {"t": "Persona", "n": "Diderot i d'Alembert", "d": "Autors de l'Enciclopèdia."}, "Dura Europos": {"t": "Lloc", "n": "Dura Europos", "d": "Sinagoga a Síria amb les imatges jueves més antigues (finals del s. III), entre elles el tabernacle i Aaron."}, "Enciclopèdia metòdica de les belles arts": {"t": "Llibre / tractat", "n": "Enciclopèdia metòdica de les belles arts", "d": "Publicada per Levesque i Watelet. Font que cal tenir present."}, "Heinrich Wölfflin": {"t": "Persona", "n": "Heinrich Wölfflin", "d": "Conceptes fonamentals de la història de l'art (principis del s. XX): cinc parelles de conceptes contraposats."}, "Home de Vitruvi": {"t": "Obra", "n": "Home de Vitruvi", "d": "Dibuix de Leonardo (cap al 1490): l'home fa vuit caps; el melic és el centre del cercle."}, "Imperi otomà": {"t": "Lloc", "n": "Imperi otomà", "d": "S. XV–XVI: a la cort es desenvolupa l'acadèmia imperial ehl-i hiref."}, "Jean-Baptiste Du Bos": {"t": "Persona", "n": "Jean-Baptiste Du Bos", "d": "Reflexions crítiques sobre la poesia i la pintura (1719): totes les belles arts comuniquen emocions."}, "Jonàs": {"t": "Personatge bíblic", "n": "Jonàs", "d": "Profeta de l'Antic Testament: tres dies i tres nits al ventre de la balena. Tipus o prefigura de Crist."}, "Joshua Reynolds": {"t": "Persona", "n": "Joshua Reynolds", "d": "Discursos. A classe: «segur que surt a l'examen»."}, "Kitabkhana": {"t": "Institució", "n": "Kitabkhana", "d": "Acadèmia de pintura de l'Índia mogol (s. XVI–XVII). Tenia 150 artistes."}, "Leonardo da Vinci": {"t": "Persona", "n": "Leonardo da Vinci", "d": "3a etapa de Vasari. Tractat de la pintura (la pintura és una ciència), l'Home de Vitruvi i la Gioconda."}, "Levesque i Watelet": {"t": "Persona", "n": "Levesque i Watelet", "d": "Van publicar l'Enciclopèdia metòdica de les belles arts."}, "Marina Abramović": {"t": "Persona", "n": "Marina Abramović", "d": "Artista. A Rhythm 0 es va oferir al públic, que li va fer de tot."}, "Masaccio": {"t": "Persona", "n": "Masaccio", "d": "2a etapa de Vasari (s. XV). La Trinitat: perspectiva lineal i escorç."}, "Miquel Àngel": {"t": "Persona", "n": "Miquel Àngel", "d": "3a etapa de Vasari. Al paragone: pintura i escultura són iguals pel disegno."}, "Ragamala": {"t": "Gènere", "n": "Ragamala", "d": "Gènere de pintura de l'Índia: «garlanda de ragues (melodies)». Pinta melodies codificades en forma d'emoció."}, "Rembrandt": {"t": "Persona", "n": "Rembrandt", "d": "Les tres creus: exemple de l'estil pictòric i de la forma oberta."}, "Rhythm 0": {"t": "Obra", "n": "Rhythm 0", "d": "Performance de Marina Abramović: es va oferir al públic, que li va fer de tot. Els apunts: «és molt desagradable»."}, "Sant Gregori el Gran": {"t": "Persona", "n": "Sant Gregori el Gran", "d": "Papa. Les imatges han de tenir finalitat didàctica: adorar una imatge no és el mateix que comunicar."}, "Sofistes": {"t": "Grup / escola", "n": "Sofistes", "d": "Una cosa és bella si genera plaer als sentits."}, "Udine": {"t": "Lloc", "n": "Udine", "d": "Hi ha el mosaic pavimental de la humanitas que surt als apunts."}, "Xina Song": {"t": "Lloc", "n": "Xina Song", "d": "Dinastia Song (s. X–XII): acadèmia de pintura imperial que regia els pintors de l'emperador."}, "Èxode": {"t": "Text", "n": "Èxode", "d": "Llibre de l'Antic Testament: «No faràs ídols…». Origen del rebuig cristià inicial a les imatges."}, "Índia mogol": {"t": "Lloc", "n": "Índia mogol", "d": "S. XVI–XVII: s'hi desenvolupa l'acadèmia de pintura anomenada kitabkhana."}}}</script>
+<script>
+const D=JSON.parse(document.getElementById('d').textContent);
+let done=0,good=0;const total=D.qs.length;
+const sc=document.getElementById('score'),fin=document.getElementById('final');
+function upd(){sc.textContent=`Encerts: ${good} / ${done} contestades (de ${total})`;
+ if(done===total){fin.textContent=`Resultat: ${good} de ${total} (${Math.round(good*10/total*10)/10} sobre 10). El test no resta.`}}
+// Context on hover (or tap) for the named entities. Entities that would give the answer away stay off until you answer.
+const tip=document.getElementById('tip');let pinned=null;
+function showTip(el){const g=D.gl[el.dataset.k];tip.replaceChildren();
+ const t=document.createElement('div');t.className='tt';t.textContent=g.t;const b=document.createElement('b');b.textContent=g.n;
+ const d=document.createElement('div');d.textContent=g.d;tip.append(t,b,d);tip.style.display='block';
+ const r=el.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
+ tip.style.left=Math.max(8,Math.min(r.left,innerWidth-w-8))+'px';
+ tip.style.top=(r.bottom+6+h>innerHeight-8?Math.max(8,r.top-h-6):r.bottom+6)+'px';}
+function hideTip(){tip.style.display='none';pinned=null;}
+document.addEventListener('mouseover',e=>{const el=e.target.closest('.ent:not(.off)');if(el)showTip(el);});
+document.addEventListener('mouseout',e=>{if(e.target.closest('.ent')&&!pinned)tip.style.display='none';});
+document.addEventListener('click',e=>{const el=e.target.closest('.ent:not(.off)');if(el){showTip(el);pinned=el;}else hideTip();});
+addEventListener('scroll',hideTip,{passive:true});
+function render(parent,segs,off){segs.forEach(s=>{if(typeof s==='string'){parent.append(s);return;}
+ const el=document.createElement('span');el.className='ent'+(off(s[1])?' off':'');el.dataset.k=s[1];el.textContent=s[0];parent.append(el);});}
+const plain=segs=>segs.map(s=>typeof s==='string'?s:s[0]).join('');
+const list=document.getElementById('qs');
+D.qs.forEach((x,n)=>{
+ const box=document.createElement('section');box.className='q';
+ const h=document.createElement('h2');const t=document.createElement('span');t.className='tag';t.textContent=`${n+1}. ${x.sec}`;
+ h.append(t);render(h,x.q,k=>x.lock.includes(k));box.append(h);
+ const fb=document.createElement('div');let answered=false;
+ const btns=x.opts.map((o,i)=>{const b=document.createElement('button');b.className='opt';b.append(`${'abcd'[i]}) `);render(b,o,()=>true);
+  b.onclick=()=>{if(answered)return;answered=true;btns.forEach(z=>z.classList.add('done'));done++;
+   box.querySelectorAll('.ent.off').forEach(z=>z.classList.remove('off'));
+   if(i===x.ok){good++;b.classList.add('ok');fb.className='fb ok';fb.textContent='Correcte!';}
+   else{b.classList.add('ko');btns[x.ok].classList.add('ok');fb.className='fb ko';fb.textContent=`Incorrecte. La correcta era la ${'abcd'[x.ok]}) ${plain(x.opts[x.ok])}`;}
+   if(x.why){const w=document.createElement('div');w.className='why';w.textContent=x.why;fb.append(w);}
+   upd();};box.append(b);return b;});
+ box.append(fb);list.append(box);});
+render(document.getElementById('essayq'),D.essay.q,()=>false);
+const ul=document.getElementById('keys');D.essay.keys.forEach(k=>{const li=document.createElement('li');render(li,k,()=>false);ul.append(li);});
+document.getElementById('show').onclick=e=>{ul.style.display='block';e.target.remove();};
+upd();
+</script>
+</body></html>

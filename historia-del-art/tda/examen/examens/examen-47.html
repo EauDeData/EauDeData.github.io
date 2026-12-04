@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Examen 47 · Teoria de l'Art</title><style>
+:root{--bg:#f7f7f4;--card:#fff;--ink:#1d1d1b;--mute:#666;--line:#ddd;--ok:#1f7a3a;--okbg:#e4f3e8;--ko:#b3261e;--kobg:#fbe5e3;--acc:#2a3a8f}
+@media (prefers-color-scheme:dark){:root{--bg:#1a1a19;--card:#242423;--ink:#ecece8;--mute:#a5a59f;--line:#3a3a38;--ok:#7fd39a;--okbg:#1e3626;--ko:#f29a92;--kobg:#3d2220;--acc:#9fb0ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Georgia,"Palatino Linotype",serif}
+main{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:24px;margin:8px 0 2px}
+.sub{color:var(--mute);margin:0 0 16px;font-size:14px}
+nav{display:flex;gap:12px;flex-wrap:wrap;font-size:14px;margin-bottom:8px}
+a{color:var(--acc)}
+.score{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);font-weight:bold;z-index:1}
+.q{background:var(--card);border:1px solid var(--line);padding:14px 14px 10px;margin:14px 0}
+.q h2{font-size:16px;margin:0 0 10px;font-weight:bold}
+.q .tag{display:block;font-size:12px;color:var(--mute);font-weight:normal;margin-bottom:4px}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 11px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;cursor:pointer}
+.opt:hover:not(.done){border-color:var(--acc)}
+.opt.done{cursor:default}
+.ent{border-bottom:1px dotted var(--acc);cursor:help}
+.ent.off{border-bottom:0;cursor:inherit}
+#tip{position:fixed;display:none;z-index:10;max-width:340px;background:var(--card);color:var(--ink);border:1px solid var(--acc);padding:8px 10px;font-size:14px;line-height:1.4;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+#tip .tt{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+#tip b{display:block;margin:1px 0 3px}
+.opt.ok{background:var(--okbg);border-color:var(--ok);color:var(--ink)}
+.opt.ko{background:var(--kobg);border-color:var(--ko);color:var(--ink)}
+.fb{margin:8px 0 2px;font-size:15px}
+.fb.ok{color:var(--ok)} .fb.ko{color:var(--ko)}
+.why{color:var(--mute);font-size:14px;margin-top:2px}
+textarea{width:100%;min-height:180px;font:inherit;padding:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+button.main{font:inherit;padding:8px 14px;border:1px solid var(--acc);background:transparent;color:var(--acc);cursor:pointer;margin-top:8px}
+.keys{display:none;margin-top:10px}
+.final{font-size:18px;font-weight:bold;margin-top:20px}
+</style></head>
+<body><main>
+<nav><a href="index.html">Tots els exàmens</a><a href="examen-46.html">← Examen 46</a><a href="examen-48.html">Examen 48 →</a><a href="#" onclick="location.reload();return false">Torna a començar</a></nav>
+<h1>Examen de pràctica 47</h1>
+<p class="sub">Teoria de l'Art · 20 preguntes tipus test (no resten) i un tema per desenvolupar. Preguntes tretes dels apunts.</p>
+<p class="sub">Passa el ratolí (o toca) per sobre dels noms <span class="ent" style="cursor:inherit">subratllats</span> per veure'n el context dels apunts: autors, obres, llibres, institucions… Els noms de les opcions, i els que donarien la resposta, s'activen quan contestes.</p>
+<div class="score" id="score"></div>
+<div id="qs"></div>
+<div class="final" id="final"></div>
+<section class="q"><h2><span class="tag">Tema per desenvolupar</span><span id="essayq"></span></h2>
+<p class="sub">Posa exemples d'obres d'art de dins o de fora dels apunts.</p>
+<textarea placeholder="Escriu aquí el teu esquema o la teva resposta…"></textarea>
+<button class="main" id="show">Mostra els punts clau dels apunts</button>
+<ul class="keys" id="keys"></ul></section>
+</main>
+<div id="tip" role="tooltip"></div>
+<script type="application/json" id="d">{"qs": [{"sec": "Antiguitat tardana i Edat Mitjana", "q": ["Què representava la iconografia del pastor per als romans?"], "lock": [], "opts": [["La fertilitat"], ["El bon govern"], ["El sacrifici"], ["La ", ["humanitas", "Humanitas"], " (filantropia)"]], "ok": 3, "why": ""}, {"sec": "Què fa que una cosa sigui art", "q": ["En quina època va escriure ", ["Xie He", "Xie He"], "?"], "lock": ["Xie He"], "opts": [["Segle II aC, a l'Índia"], ["Segles V–VI, a la Xina"], ["Segles XV–XVI, a l'", ["Imperi otomà", "Imperi otomà"]], ["Segles X–XII, a la Xina"]], "ok": 1, "why": ""}, {"sec": "Acadèmies i belles arts", "q": ["Quin és el primer criteri comú a totes les belles arts, segons ", ["Du Bos", "Jean-Baptiste Du Bos"], " (1719)?"], "lock": ["Jean-Baptiste Du Bos"], "opts": [["Totes imiten la natura"], ["Totes comuniquen emocions"], ["Totes són útils"], ["Totes requereixen treball manual"]], "ok": 1, "why": ""}, {"sec": "Anàlisi formal", "q": ["Com delimita les formes l'estil pictòric?"], "lock": [], "opts": [["Amb línies que contornegen les figures"], ["Amb perspectiva atmosfèrica"], ["Amb taques de color o amb zones de llum i d'ombra"], ["Amb una quadrícula"]], "ok": 2, "why": ""}, {"sec": "Grècia i Roma", "q": ["Quants volums tenia el tractat ", ["De architectura", "De architectura"], " de ", ["Vitruvi", "Vitruvi"], "?"], "lock": ["De architectura", "Vitruvi"], "opts": [["Set"], ["Quatre"], ["Dotze"], ["Deu"]], "ok": 3, "why": ""}, {"sec": "Què fa que una cosa sigui art", "q": ["Quin d'aquests NO és un indicador de la teoria del cúmul als apunts?"], "lock": [], "opts": [["El reconeixement institucional"], ["L'expressió d'emocions"], ["Els significats complexos"], ["La intencionalitat artística"]], "ok": 0, "why": "El reconeixement institucional és una condició d'artisticitat, no un indicador del cúmul."}, {"sec": "Renaixement", "q": ["Per a ", ["Vasari", "Giorgio Vasari"], ", què defineix l'estil?"], "lock": [], "opts": [["Les propietats formals d'una obra"], ["La personalitat d'un artista"], ["El valor epistèmic"], ["Les característiques artístiques d'un període"]], "ok": 3, "why": ""}, {"sec": "Renaixement", "q": ["En quin any s'aprova la solució de ", ["Brunelleschi", "Filippo Brunelleschi"], " per a la ", ["cúpula de Santa Maria del Fiore", "Cúpula de Santa Maria del Fiore"], "?"], "lock": ["Cúpula de Santa Maria del Fiore", "Filippo Brunelleschi"], "opts": [["1648"], ["1490"], ["1563"], ["1420"]], "ok": 3, "why": ""}, {"sec": "Grècia i Roma", "q": ["Per què sorgeix la classificació de ", ["Posidoni", "Posidoni"], "?"], "lock": [], "opts": [["Per solucionar la tensió entre veure malament allò productiu i bé allò intel·lectual"], ["Per ordenar les biblioteques"], ["Per imposició de l'Església"], ["Per organitzar les acadèmies"]], "ok": 0, "why": ""}, {"sec": "Anàlisi formal", "q": ["Quins tres aspectes del color distingeixen els apunts?"], "lock": [], "opts": [["Vermell, groc i blau"], ["Clar, fosc i mitjà"], ["To o matís, saturació i lluminositat"], ["Calent, fred i neutre"]], "ok": 2, "why": ""}, {"sec": "Cultura de masses", "q": ["Què és l'apropiació?"], "lock": [], "opts": [["Comprar una obra"], ["Fer servir una imatge existent per fer una obra nova"], ["Copiar els antics a l'acadèmia"], ["Atribuir una obra a un autor"]], "ok": 1, "why": ""}, {"sec": "Índia", "q": ["Com es traduiria aproximadament «", ["ragamala", "Ragamala"], "»?"], "lock": ["Ragamala"], "opts": [["Llibre dels colors"], ["Garlanda de melodies (ragues)"], ["Teatre de les emocions"], ["Pintura dels déus"]], "ok": 1, "why": ""}, {"sec": "Egipte faraònic", "q": ["A quina línia de la quadrícula queda sempre la part alta dels cabells?"], "lock": [], "opts": [["La 18"], ["La 7"], ["La 8"], ["La 3"]], "ok": 0, "why": ""}, {"sec": "Egipte faraònic", "q": ["Per què ", ["Ptah", "Ptah"], " és el patró dels artesans?"], "lock": ["Ptah"], "opts": [["Perquè pagava els tallers"], ["Perquè era el déu de la bellesa"], ["Perquè va construir les piràmides"], ["Perquè els artesans segueixen el mateix procés: pensar, verbalitzar i materialitzar"]], "ok": 3, "why": ""}, {"sec": "Anàlisi iconogràfica i iconològica", "q": ["Com és l'habilitat de mirar, segons els apunts?"], "lock": [], "opts": [["Innata"], ["Adquirida: l'aprenem vivint en societat"], ["Exclusiva dels artistes"], ["Igual en totes les cultures"]], "ok": 1, "why": ""}, {"sec": "Què fa que una cosa sigui art", "q": [["Erased de Kooning Drawing", "Erased de Kooning Drawing"], ", de ", ["Rauschenberg", "Robert Rauschenberg"], ", és l'exemple de…"], "lock": [], "opts": [["estil"], ["plaer estètic"], ["crítica"], ["imaginació, amb la figuració reduïda al mínim"]], "ok": 3, "why": ""}, {"sec": "Renaixement", "q": ["Què vol dir que l'artista renaixentista crea ex novo?"], "lock": [], "opts": [["Que imita la natura"], ["Que copia els antics"], ["Que treballa en sèrie"], ["Que, com Déu, crea del no-res"]], "ok": 3, "why": ""}, {"sec": "Mercat, museu, cànon i exclusions", "q": ["Quina obra protagonitza la ", ["controvèrsia de Dresden", "Controvèrsia de Dresden"], "?"], "lock": ["Controvèrsia de Dresden"], "opts": [["La ", ["Trinitat de Masaccio", "Trinitat"]], [["Les Menines", "Les Menines"]], [["La Gioconda", "La Gioconda"]], ["La ", ["Mare de Déu del burgmestre", "Mare de Déu del burgmestre"], ", de ", ["Holbein", "Hans Holbein"]]], "ok": 3, "why": ""}, {"sec": "Antiguitat tardana i Edat Mitjana", "q": ["Què reivindicava ", ["Hugo de Sant Víctor", "Hugo de Sant Víctor"], "?"], "lock": ["Hugo de Sant Víctor"], "opts": [["El valor intel·lectual del coneixement"], ["L'ingenium"], ["El valor de les produccions artístiques per l'habilitat manual"], ["La bellesa sensible"]], "ok": 2, "why": ""}, {"sec": "Acadèmies i belles arts", "q": ["Què és un ofici per a ", ["Batteux", "Charles Batteux"], "?"], "lock": [], "opts": [["Una pràctica destinada a produir objectes útils"], ["Una art mimètica"], ["Una pràctica orientada al plaer"], ["Una art liberal"]], "ok": 0, "why": ""}], "essay": {"q": ["Segons els apunts sobre cultura de masses, com afecta l'apropiació a l'autoria?"], "keys": [["Apropiació: fer servir una imatge existent per fer una obra nova."], ["Autoria: qui pren les decisions que donen forma a l'obra."], ["Cal distingir el creador original i el de l'obra apropiada."], ["Relació amb ", ["Foucault", "Michel Foucault"], " i ", ["Barthes", "Roland Barthes"], ", i amb ", ["Claire Fontaine", "Claire Fontaine"], " o ", ["Not Pollock", "Not Pollock"], "."]]}, "gl": {"Charles Batteux": {"t": "Persona", "n": "Charles Batteux", "d": "Les belles arts reduïdes a un mateix principi (1746): ofici, belles arts i arts mixtes."}, "Claire Fontaine": {"t": "Col·lectiu", "n": "Claire Fontaine", "d": "Col·lectiu d'artistes que produeixen de forma indivisible. Foreigners Everywhere, en un munt de llengües."}, "Controvèrsia de Dresden": {"t": "Esdeveniment", "n": "Controvèrsia de Dresden", "d": "Exposició del 1871 a Dresden que va qüestionar l'atribució a Holbein de la Mare de Déu del burgmestre."}, "Cúpula de Santa Maria del Fiore": {"t": "Obra", "n": "Cúpula de Santa Maria del Fiore", "d": "Cúpula de Brunelleschi a Florència, aprovada el 1420: doble closca, maons i opus spicatum."}, "De architectura": {"t": "Llibre / tractat", "n": "De architectura", "d": "Tractat de Vitruvi en deu volums. Es recupera al Renaixement i s'estudia a la Reial Acadèmia d'Arquitectura."}, "Erased de Kooning Drawing": {"t": "Obra", "n": "Erased de Kooning Drawing", "d": "Obra de Rauschenberg: va demanar un dibuix a un altre artista i el va esborrar fins que no es veia res."}, "Filippo Brunelleschi": {"t": "Persona", "n": "Filippo Brunelleschi", "d": "Arquitecte; la cúpula de Santa Maria del Fiore (1420). Biografiat per Manetti; Vasari el posa a la 2a etapa."}, "Giorgio Vasari": {"t": "Persona", "n": "Giorgio Vasari", "d": "Les vides…: història de l'art recent (s. XIII–XVI) com a evolució d'estils, en tres etapes."}, "Hans Holbein": {"t": "Persona", "n": "Hans Holbein", "d": "Durant segles se li va atribuir la Mare de Déu del burgmestre de Dresden; el seu original és del s. XVI."}, "Hugo de Sant Víctor": {"t": "Persona", "n": "Hugo de Sant Víctor", "d": "Monjo i teòleg; els apunts el situen al s. XIII (per comprovar). Valorava les obres per l'habilitat manual."}, "Humanitas": {"t": "Iconografia", "n": "Humanitas", "d": "Ús romà de la iconografia del pastor per representar la filantropia. Exemple: mosaic pavimental a Udine."}, "Imperi otomà": {"t": "Lloc", "n": "Imperi otomà", "d": "S. XV–XVI: a la cort es desenvolupa l'acadèmia imperial ehl-i hiref."}, "Jean-Baptiste Du Bos": {"t": "Persona", "n": "Jean-Baptiste Du Bos", "d": "Reflexions crítiques sobre la poesia i la pintura (1719): totes les belles arts comuniquen emocions."}, "La Gioconda": {"t": "Obra", "n": "La Gioconda", "d": "Obra de Leonardo on aplica la perspectiva atmosfèrica."}, "Les Menines": {"t": "Obra", "n": "Les Menines", "d": "Velázquez i Picasso: imatges de classe de la primera part, sense explicar."}, "Mare de Déu del burgmestre": {"t": "Obra", "n": "Mare de Déu del burgmestre", "d": "Obra de Holbein. El 1871, a Dresden, es va veure que la versió del museu era una còpia del s. XVII."}, "Michel Foucault": {"t": "Persona", "n": "Michel Foucault", "d": "Teòric. Què és un autor? Als apunts, sota la condició d'autoria artística."}, "Not Pollock": {"t": "Obra", "n": "Not Pollock", "d": "Obra de Mike Bidlo. A classe es va posar al costat d'un Pollock (quina és quina, per confirmar)."}, "Posidoni": {"t": "Persona", "n": "Posidoni", "d": "S. I aC. Distingeix arts liberals (sense treball físic) i arts servils (amb treball físic: pintura, escultura, arquitectura)."}, "Ptah": {"t": "Divinitat", "n": "Ptah", "d": "Déu creador de la teologia memfita: pensa (cor), verbalitza (llengua) i materialitza (mans). Patró dels artesans."}, "Ragamala": {"t": "Gènere", "n": "Ragamala", "d": "Gènere de pintura de l'Índia: «garlanda de ragues (melodies)». Pinta melodies codificades en forma d'emoció."}, "Robert Rauschenberg": {"t": "Persona", "n": "Robert Rauschenberg", "d": "Artista. Erased de Kooning Drawing: va esborrar el dibuix d'un altre artista."}, "Roland Barthes": {"t": "Persona", "n": "Roland Barthes", "d": "Teòric. La mort de l'autor. Als apunts, sota la condició d'autoria artística."}, "Trinitat": {"t": "Obra", "n": "Trinitat", "d": "Obra de Masaccio: als apunts, anàlisi de la perspectiva i exemple d'escorç arquitectònic."}, "Vitruvi": {"t": "Persona", "n": "Vitruvi", "d": "Marco Vitruvi, arquitecte romà. De architectura, en deu volums: taxis, diathesis, eurythmia i symmetria."}, "Xie He": {"t": "Persona", "n": "Xie He", "d": "Xina, segles V–VI. Va escriure el Guhua pinlu, un sistema crític amb criteris per classificar els pintors."}}}</script>
+<script>
+const D=JSON.parse(document.getElementById('d').textContent);
+let done=0,good=0;const total=D.qs.length;
+const sc=document.getElementById('score'),fin=document.getElementById('final');
+function upd(){sc.textContent=`Encerts: ${good} / ${done} contestades (de ${total})`;
+ if(done===total){fin.textContent=`Resultat: ${good} de ${total} (${Math.round(good*10/total*10)/10} sobre 10). El test no resta.`}}
+// Context on hover (or tap) for the named entities. Entities that would give the answer away stay off until you answer.
+const tip=document.getElementById('tip');let pinned=null;
+function showTip(el){const g=D.gl[el.dataset.k];tip.replaceChildren();
+ const t=document.createElement('div');t.className='tt';t.textContent=g.t;const b=document.createElement('b');b.textContent=g.n;
+ const d=document.createElement('div');d.textContent=g.d;tip.append(t,b,d);tip.style.display='block';
+ const r=el.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
+ tip.style.left=Math.max(8,Math.min(r.left,innerWidth-w-8))+'px';
+ tip.style.top=(r.bottom+6+h>innerHeight-8?Math.max(8,r.top-h-6):r.bottom+6)+'px';}
+function hideTip(){tip.style.display='none';pinned=null;}
+document.addEventListener('mouseover',e=>{const el=e.target.closest('.ent:not(.off)');if(el)showTip(el);});
+document.addEventListener('mouseout',e=>{if(e.target.closest('.ent')&&!pinned)tip.style.display='none';});
+document.addEventListener('click',e=>{const el=e.target.closest('.ent:not(.off)');if(el){showTip(el);pinned=el;}else hideTip();});
+addEventListener('scroll',hideTip,{passive:true});
+function render(parent,segs,off){segs.forEach(s=>{if(typeof s==='string'){parent.append(s);return;}
+ const el=document.createElement('span');el.className='ent'+(off(s[1])?' off':'');el.dataset.k=s[1];el.textContent=s[0];parent.append(el);});}
+const plain=segs=>segs.map(s=>typeof s==='string'?s:s[0]).join('');
+const list=document.getElementById('qs');
+D.qs.forEach((x,n)=>{
+ const box=document.createElement('section');box.className='q';
+ const h=document.createElement('h2');const t=document.createElement('span');t.className='tag';t.textContent=`${n+1}. ${x.sec}`;
+ h.append(t);render(h,x.q,k=>x.lock.includes(k));box.append(h);
+ const fb=document.createElement('div');let answered=false;
+ const btns=x.opts.map((o,i)=>{const b=document.createElement('button');b.className='opt';b.append(`${'abcd'[i]}) `);render(b,o,()=>true);
+  b.onclick=()=>{if(answered)return;answered=true;btns.forEach(z=>z.classList.add('done'));done++;
+   box.querySelectorAll('.ent.off').forEach(z=>z.classList.remove('off'));
+   if(i===x.ok){good++;b.classList.add('ok');fb.className='fb ok';fb.textContent='Correcte!';}
+   else{b.classList.add('ko');btns[x.ok].classList.add('ok');fb.className='fb ko';fb.textContent=`Incorrecte. La correcta era la ${'abcd'[x.ok]}) ${plain(x.opts[x.ok])}`;}
+   if(x.why){const w=document.createElement('div');w.className='why';w.textContent=x.why;fb.append(w);}
+   upd();};box.append(b);return b;});
+ box.append(fb);list.append(box);});
+render(document.getElementById('essayq'),D.essay.q,()=>false);
+const ul=document.getElementById('keys');D.essay.keys.forEach(k=>{const li=document.createElement('li');render(li,k,()=>false);ul.append(li);});
+document.getElementById('show').onclick=e=>{ul.style.display='block';e.target.remove();};
+upd();
+</script>
+</body></html>

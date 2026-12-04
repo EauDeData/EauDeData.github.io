@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Examen 34 · Teoria de l'Art</title><style>
+:root{--bg:#f7f7f4;--card:#fff;--ink:#1d1d1b;--mute:#666;--line:#ddd;--ok:#1f7a3a;--okbg:#e4f3e8;--ko:#b3261e;--kobg:#fbe5e3;--acc:#2a3a8f}
+@media (prefers-color-scheme:dark){:root{--bg:#1a1a19;--card:#242423;--ink:#ecece8;--mute:#a5a59f;--line:#3a3a38;--ok:#7fd39a;--okbg:#1e3626;--ko:#f29a92;--kobg:#3d2220;--acc:#9fb0ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Georgia,"Palatino Linotype",serif}
+main{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:24px;margin:8px 0 2px}
+.sub{color:var(--mute);margin:0 0 16px;font-size:14px}
+nav{display:flex;gap:12px;flex-wrap:wrap;font-size:14px;margin-bottom:8px}
+a{color:var(--acc)}
+.score{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);font-weight:bold;z-index:1}
+.q{background:var(--card);border:1px solid var(--line);padding:14px 14px 10px;margin:14px 0}
+.q h2{font-size:16px;margin:0 0 10px;font-weight:bold}
+.q .tag{display:block;font-size:12px;color:var(--mute);font-weight:normal;margin-bottom:4px}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 11px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;cursor:pointer}
+.opt:hover:not(.done){border-color:var(--acc)}
+.opt.done{cursor:default}
+.ent{border-bottom:1px dotted var(--acc);cursor:help}
+.ent.off{border-bottom:0;cursor:inherit}
+#tip{position:fixed;display:none;z-index:10;max-width:340px;background:var(--card);color:var(--ink);border:1px solid var(--acc);padding:8px 10px;font-size:14px;line-height:1.4;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+#tip .tt{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+#tip b{display:block;margin:1px 0 3px}
+.opt.ok{background:var(--okbg);border-color:var(--ok);color:var(--ink)}
+.opt.ko{background:var(--kobg);border-color:var(--ko);color:var(--ink)}
+.fb{margin:8px 0 2px;font-size:15px}
+.fb.ok{color:var(--ok)} .fb.ko{color:var(--ko)}
+.why{color:var(--mute);font-size:14px;margin-top:2px}
+textarea{width:100%;min-height:180px;font:inherit;padding:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+button.main{font:inherit;padding:8px 14px;border:1px solid var(--acc);background:transparent;color:var(--acc);cursor:pointer;margin-top:8px}
+.keys{display:none;margin-top:10px}
+.final{font-size:18px;font-weight:bold;margin-top:20px}
+</style></head>
+<body><main>
+<nav><a href="index.html">Tots els exàmens</a><a href="examen-33.html">← Examen 33</a><a href="examen-35.html">Examen 35 →</a><a href="#" onclick="location.reload();return false">Torna a començar</a></nav>
+<h1>Examen de pràctica 34</h1>
+<p class="sub">Teoria de l'Art · 20 preguntes tipus test (no resten) i un tema per desenvolupar. Preguntes tretes dels apunts.</p>
+<p class="sub">Passa el ratolí (o toca) per sobre dels noms <span class="ent" style="cursor:inherit">subratllats</span> per veure'n el context dels apunts: autors, obres, llibres, institucions… Els noms de les opcions, i els que donarien la resposta, s'activen quan contestes.</p>
+<div class="score" id="score"></div>
+<div id="qs"></div>
+<div class="final" id="final"></div>
+<section class="q"><h2><span class="tag">Tema per desenvolupar</span><span id="essayq"></span></h2>
+<p class="sub">Posa exemples d'obres d'art de dins o de fora dels apunts.</p>
+<textarea placeholder="Escriu aquí el teu esquema o la teva resposta…"></textarea>
+<button class="main" id="show">Mostra els punts clau dels apunts</button>
+<ul class="keys" id="keys"></ul></section>
+</main>
+<div id="tip" role="tooltip"></div>
+<script type="application/json" id="d">{"qs": [{"sec": "Acadèmies i belles arts", "q": ["Quin d'aquests temes és pintura d'història per a ", ["Félibien", "André Félibien"], "?"], "lock": [], "opts": [["Un episodi mitològic"], ["Un nu"], ["Una escena de la vida quotidiana"], ["Un paisatge"]], "ok": 0, "why": ""}, {"sec": "Renaixement", "q": ["En què es basa la bellesa de l'edifici per als tractats renaixentistes?"], "lock": [], "opts": [["En la riquesa dels materials"], ["En el plaer dels sentits"], ["En la utilitat"], ["En l'ordre i l'harmonia de les seves parts"]], "ok": 3, "why": ""}, {"sec": "Grècia i Roma", "q": ["Quin criteri fa servir ", ["Posidoni", "Posidoni"], " per separar arts liberals i servils?"], "lock": ["Posidoni"], "opts": [["Si imiten la realitat"], ["Si són belles"], ["Si requereixen treball físic"], ["Si són útils"]], "ok": 2, "why": ""}, {"sec": "Grècia i Roma", "q": ["Quantes arts liberals inclou ", ["Varró", "Varró"], "?"], "lock": ["Varró"], "opts": [["Nou"], ["Dotze"], ["Tres"], ["Set"]], "ok": 0, "why": ""}, {"sec": "Anàlisi formal", "q": ["Què és la textura?"], "lock": [], "opts": [["La direcció dels elements"], ["La qualitat que té la superfície de l'obra"], ["La repetició dels elements"], ["La diferència entre parts"]], "ok": 1, "why": ""}, {"sec": "Egipte faraònic", "q": ["Per què ", ["Ptah", "Ptah"], " és el patró dels artesans?"], "lock": ["Ptah"], "opts": [["Perquè va construir les piràmides"], ["Perquè era el déu de la bellesa"], ["Perquè pagava els tallers"], ["Perquè els artesans segueixen el mateix procés: pensar, verbalitzar i materialitzar"]], "ok": 3, "why": ""}, {"sec": "Renaixement", "q": ["Per a què servia la doble closca de la cúpula de ", ["Brunelleschi", "Filippo Brunelleschi"], "?"], "lock": [], "opts": [["Per fer-la més pesada"], ["Per fer-hi entrar llum"], ["La cúpula interna redueix el diàmetre que s'ha de cobrir"], ["Per decorar l'interior"]], "ok": 2, "why": ""}, {"sec": "Anàlisi formal", "q": ["Què és la forma tancada?"], "lock": [], "opts": [["Figures col·locades en diversos plans"], ["Formes amb graus diferents de detall"], ["Una escena que continua més enllà dels límits"], ["Una escena que sembla completa dins dels límits de la composició"]], "ok": 3, "why": ""}, {"sec": "Acadèmies i belles arts", "q": ["Què és la pintura de gènere?"], "lock": [], "opts": [["La representació d'escenes de la vida quotidiana"], ["La natura morta"], ["La pintura d'història"], ["La pintura de dones"]], "ok": 0, "why": ""}, {"sec": "Antiguitat tardana i Edat Mitjana", "q": ["Per què es rebutjaven les arts mimètiques?"], "lock": [], "opts": [["Perquè es consideraven una pràctica pagana"], ["Perquè eren treball manual"], ["Perquè eren cares"], ["Perquè no imitaven la natura"]], "ok": 0, "why": ""}, {"sec": "Mercat, museu, cànon i exclusions", "q": ["Quan es matricula la primera dona a la ", ["Real Academia de San Fernando", "Real Academia de San Fernando"], " de Madrid?"], "lock": ["Real Academia de San Fernando"], "opts": [["El 1648"], ["El 1870"], ["El 1860"], ["El 1890"]], "ok": 1, "why": ""}, {"sec": "Anàlisi iconogràfica i iconològica", "q": ["Què és una convenció visual?"], "lock": [], "opts": [["Un gènere pictòric"], ["Una acadèmia"], ["Una manera de representar que una comunitat coneix i comparteix"], ["Una regla de proporció"]], "ok": 2, "why": ""}, {"sec": "Índia", "q": ["Quina és la pregunta de partida de la teoria del rasa?"], "lock": [], "opts": [["Com classificar les arts"], ["Com imitar la natura"], ["Com les representacions visuals generen una experiència emocional"], ["Com representar el cos proporcionat"]], "ok": 2, "why": ""}, {"sec": "Egipte faraònic", "q": ["Per als egipcis, la producció artesanal i la producció artística eren…"], "lock": [], "opts": [["jerarquitzades, amb l'artística per sobre"], ["arts liberals i arts servils"], ["sinònims"], ["oposades"]], "ok": 2, "why": ""}, {"sec": "Què fa que una cosa sigui art", "q": ["Segons els apunts, el repte intel·lectual de ", ["Dutton", "Denis Dutton"], " és…"], "lock": [], "opts": [["el mateix que la saturació emocional"], ["el que abans s'havia definit com a valor cognitiu"], ["el mateix que el virtuosisme"], ["el mateix que el focus especial"]], "ok": 1, "why": ""}, {"sec": "Cultura de masses", "q": ["Quan s'origina la cultura de masses?"], "lock": [], "opts": [["A finals del segle XIX, amb les grans tirades de premsa i la publicitat impresa"], ["Al Renaixement, amb la impremta"], ["Amb internet"], ["Als anys setanta"]], "ok": 0, "why": ""}, {"sec": "Renaixement", "q": ["Qui va escriure la biografia de ", ["Brunelleschi", "Filippo Brunelleschi"], "?"], "lock": ["Filippo Brunelleschi"], "opts": [[["Cennino Cennini", "Cennino Cennini"]], [["Giorgio Vasari", "Giorgio Vasari"]], [["Antonio Manetti", "Antonio Manetti"]], [["Lorenzo Ghiberti", "Lorenzo Ghiberti"]]], "ok": 2, "why": ""}, {"sec": "Què fa que una cosa sigui art", "q": ["En quin any situen els apunts ", ["Problemes d'estil", "Problemes d'estil"], ", de ", ["Riegl", "Alois Riegl"], "?"], "lock": ["Alois Riegl", "Problemes d'estil"], "opts": [["1915"], ["1746"], ["1939"], ["1893"]], "ok": 3, "why": "Riegl – 1893, Problemes d'estil. Per a una història de l'ornamentació."}, {"sec": "Antiguitat tardana i Edat Mitjana", "q": ["Quina va ser la primera reacció dels pensadors cristians cap a les imatges?"], "lock": [], "opts": [["La finalitat didàctica"], ["L'entusiasme"], ["La indiferència"], ["La intolerància"]], "ok": 3, "why": ""}, {"sec": "Què fa que una cosa sigui art", "q": ["Què pretén destruir el col·lectiu ", ["Claire Fontaine", "Claire Fontaine"], "?"], "lock": [], "opts": [["La idea d'estil"], ["El plaer estètic"], ["Les institucions artístiques"], ["La idea d'individualitat artística"]], "ok": 3, "why": ""}], "essay": {"q": ["Segons ", ["sant Gregori el Gran", "Sant Gregori el Gran"], ", com afecta la finalitat didàctica a les primeres imatges cristianes?"], "keys": [["Primer, intolerància: l'", ["Èxode", "Èxode"], " i els ídols; ", ["Climent d'Alexandria", "Climent d'Alexandria"], "."], ["Gir quan el cristianisme es pot expandir."], ["Catacumbes i sarcòfags; difondre els dogmes."], ["Adorar no és comunicar; ", ["Bon Pastor", "Bon Pastor"], " i interpretació tipològica (", ["Jonàs", "Jonàs"], ")."]]}, "gl": {"Alois Riegl": {"t": "Persona", "n": "Alois Riegl", "d": "Teòric. Problemes d'estil. Per a una història de l'ornamentació (1893): la voluntat artística (Kunstwollen)."}, "André Félibien": {"t": "Persona", "n": "André Félibien", "d": "Jerarquia dels gèneres (criteris des del 1667, publicats el 1668): la pintura d'història al capdamunt."}, "Antonio Manetti": {"t": "Persona", "n": "Antonio Manetti", "d": "Va escriure la Vida de Filippo di ser Brunellesco (s. XV)."}, "Bon Pastor": {"t": "Iconografia", "n": "Bon Pastor", "d": "Crist com a jove amb un corder a les espatlles, envoltat d'ovelles. Deriva del kriophoros i de la humanitas."}, "Cennino Cennini": {"t": "Persona", "n": "Cennino Cennini", "d": "Pintor. El llibre de la pintura (s. XIV): l'ingenium està relacionat amb la imaginació."}, "Claire Fontaine": {"t": "Col·lectiu", "n": "Claire Fontaine", "d": "Col·lectiu d'artistes que produeixen de forma indivisible. Foreigners Everywhere, en un munt de llengües."}, "Climent d'Alexandria": {"t": "Persona", "n": "Climent d'Alexandria", "d": "Pare de l'Església. Defensa el rebuig de les arts mimètiques com a pràctica pagana."}, "Denis Dutton": {"t": "Persona", "n": "Denis Dutton", "d": "Teoria transcultural: 12 elements que, segons ell, apareixen a l'art de totes les cultures."}, "Filippo Brunelleschi": {"t": "Persona", "n": "Filippo Brunelleschi", "d": "Arquitecte; la cúpula de Santa Maria del Fiore (1420). Biografiat per Manetti; Vasari el posa a la 2a etapa."}, "Giorgio Vasari": {"t": "Persona", "n": "Giorgio Vasari", "d": "Les vides…: història de l'art recent (s. XIII–XVI) com a evolució d'estils, en tres etapes."}, "Jonàs": {"t": "Personatge bíblic", "n": "Jonàs", "d": "Profeta de l'Antic Testament: tres dies i tres nits al ventre de la balena. Tipus o prefigura de Crist."}, "Lorenzo Ghiberti": {"t": "Persona", "n": "Lorenzo Ghiberti", "d": "I commentarii: tota producció artística requereix habilitat manual, talent natural i coneixements."}, "Posidoni": {"t": "Persona", "n": "Posidoni", "d": "S. I aC. Distingeix arts liberals (sense treball físic) i arts servils (amb treball físic: pintura, escultura, arquitectura)."}, "Problemes d'estil": {"t": "Llibre / tractat", "n": "Problemes d'estil", "d": "Llibre d'Alois Riegl (1893), subtitulat Per a una història de l'ornamentació. Hi apareix el Kunstwollen."}, "Ptah": {"t": "Divinitat", "n": "Ptah", "d": "Déu creador de la teologia memfita: pensa (cor), verbalitza (llengua) i materialitza (mans). Patró dels artesans."}, "Real Academia de San Fernando": {"t": "Institució", "n": "Real Academia de San Fernando", "d": "Madrid. La primera dona s'hi matricula el 1870."}, "Sant Gregori el Gran": {"t": "Persona", "n": "Sant Gregori el Gran", "d": "Papa. Les imatges han de tenir finalitat didàctica: adorar una imatge no és el mateix que comunicar."}, "Varró": {"t": "Persona", "n": "Varró", "d": "Marco Varró, filòsof romà contemporani de Posidoni. Inclou nou arts liberals, entre elles la medicina i l'arquitectura."}, "Èxode": {"t": "Text", "n": "Èxode", "d": "Llibre de l'Antic Testament: «No faràs ídols…». Origen del rebuig cristià inicial a les imatges."}}}</script>
+<script>
+const D=JSON.parse(document.getElementById('d').textContent);
+let done=0,good=0;const total=D.qs.length;
+const sc=document.getElementById('score'),fin=document.getElementById('final');
+function upd(){sc.textContent=`Encerts: ${good} / ${done} contestades (de ${total})`;
+ if(done===total){fin.textContent=`Resultat: ${good} de ${total} (${Math.round(good*10/total*10)/10} sobre 10). El test no resta.`}}
+// Context on hover (or tap) for the named entities. Entities that would give the answer away stay off until you answer.
+const tip=document.getElementById('tip');let pinned=null;
+function showTip(el){const g=D.gl[el.dataset.k];tip.replaceChildren();
+ const t=document.createElement('div');t.className='tt';t.textContent=g.t;const b=document.createElement('b');b.textContent=g.n;
+ const d=document.createElement('div');d.textContent=g.d;tip.append(t,b,d);tip.style.display='block';
+ const r=el.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
+ tip.style.left=Math.max(8,Math.min(r.left,innerWidth-w-8))+'px';
+ tip.style.top=(r.bottom+6+h>innerHeight-8?Math.max(8,r.top-h-6):r.bottom+6)+'px';}
+function hideTip(){tip.style.display='none';pinned=null;}
+document.addEventListener('mouseover',e=>{const el=e.target.closest('.ent:not(.off)');if(el)showTip(el);});
+document.addEventListener('mouseout',e=>{if(e.target.closest('.ent')&&!pinned)tip.style.display='none';});
+document.addEventListener('click',e=>{const el=e.target.closest('.ent:not(.off)');if(el){showTip(el);pinned=el;}else hideTip();});
+addEventListener('scroll',hideTip,{passive:true});
+function render(parent,segs,off){segs.forEach(s=>{if(typeof s==='string'){parent.append(s);return;}
+ const el=document.createElement('span');el.className='ent'+(off(s[1])?' off':'');el.dataset.k=s[1];el.textContent=s[0];parent.append(el);});}
+const plain=segs=>segs.map(s=>typeof s==='string'?s:s[0]).join('');
+const list=document.getElementById('qs');
+D.qs.forEach((x,n)=>{
+ const box=document.createElement('section');box.className='q';
+ const h=document.createElement('h2');const t=document.createElement('span');t.className='tag';t.textContent=`${n+1}. ${x.sec}`;
+ h.append(t);render(h,x.q,k=>x.lock.includes(k));box.append(h);
+ const fb=document.createElement('div');let answered=false;
+ const btns=x.opts.map((o,i)=>{const b=document.createElement('button');b.className='opt';b.append(`${'abcd'[i]}) `);render(b,o,()=>true);
+  b.onclick=()=>{if(answered)return;answered=true;btns.forEach(z=>z.classList.add('done'));done++;
+   box.querySelectorAll('.ent.off').forEach(z=>z.classList.remove('off'));
+   if(i===x.ok){good++;b.classList.add('ok');fb.className='fb ok';fb.textContent='Correcte!';}
+   else{b.classList.add('ko');btns[x.ok].classList.add('ok');fb.className='fb ko';fb.textContent=`Incorrecte. La correcta era la ${'abcd'[x.ok]}) ${plain(x.opts[x.ok])}`;}
+   if(x.why){const w=document.createElement('div');w.className='why';w.textContent=x.why;fb.append(w);}
+   upd();};box.append(b);return b;});
+ box.append(fb);list.append(box);});
+render(document.getElementById('essayq'),D.essay.q,()=>false);
+const ul=document.getElementById('keys');D.essay.keys.forEach(k=>{const li=document.createElement('li');render(li,k,()=>false);ul.append(li);});
+document.getElementById('show').onclick=e=>{ul.style.display='block';e.target.remove();};
+upd();
+</script>
+</body></html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Examen 12 · Teoria de l'Art</title><style>
+:root{--bg:#f7f7f4;--card:#fff;--ink:#1d1d1b;--mute:#666;--line:#ddd;--ok:#1f7a3a;--okbg:#e4f3e8;--ko:#b3261e;--kobg:#fbe5e3;--acc:#2a3a8f}
+@media (prefers-color-scheme:dark){:root{--bg:#1a1a19;--card:#242423;--ink:#ecece8;--mute:#a5a59f;--line:#3a3a38;--ok:#7fd39a;--okbg:#1e3626;--ko:#f29a92;--kobg:#3d2220;--acc:#9fb0ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Georgia,"Palatino Linotype",serif}
+main{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:24px;margin:8px 0 2px}
+.sub{color:var(--mute);margin:0 0 16px;font-size:14px}
+nav{display:flex;gap:12px;flex-wrap:wrap;font-size:14px;margin-bottom:8px}
+a{color:var(--acc)}
+.score{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);font-weight:bold;z-index:1}
+.q{background:var(--card);border:1px solid var(--line);padding:14px 14px 10px;margin:14px 0}
+.q h2{font-size:16px;margin:0 0 10px;font-weight:bold}
+.q .tag{display:block;font-size:12px;color:var(--mute);font-weight:normal;margin-bottom:4px}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 11px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;cursor:pointer}
+.opt:hover:not(.done){border-color:var(--acc)}
+.opt.done{cursor:default}
+.ent{border-bottom:1px dotted var(--acc);cursor:help}
+.ent.off{border-bottom:0;cursor:inherit}
+#tip{position:fixed;display:none;z-index:10;max-width:340px;background:var(--card);color:var(--ink);border:1px solid var(--acc);padding:8px 10px;font-size:14px;line-height:1.4;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+#tip .tt{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+#tip b{display:block;margin:1px 0 3px}
+.opt.ok{background:var(--okbg);border-color:var(--ok);color:var(--ink)}
+.opt.ko{background:var(--kobg);border-color:var(--ko);color:var(--ink)}
+.fb{margin:8px 0 2px;font-size:15px}
+.fb.ok{color:var(--ok)} .fb.ko{color:var(--ko)}
+.why{color:var(--mute);font-size:14px;margin-top:2px}
+textarea{width:100%;min-height:180px;font:inherit;padding:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+button.main{font:inherit;padding:8px 14px;border:1px solid var(--acc);background:transparent;color:var(--acc);cursor:pointer;margin-top:8px}
+.keys{display:none;margin-top:10px}
+.final{font-size:18px;font-weight:bold;margin-top:20px}
+</style></head>
+<body><main>
+<nav><a href="index.html">Tots els exàmens</a><a href="examen-11.html">← Examen 11</a><a href="examen-13.html">Examen 13 →</a><a href="#" onclick="location.reload();return false">Torna a començar</a></nav>
+<h1>Examen de pràctica 12</h1>
+<p class="sub">Teoria de l'Art · 20 preguntes tipus test (no resten) i un tema per desenvolupar. Preguntes tretes dels apunts.</p>
+<p class="sub">Passa el ratolí (o toca) per sobre dels noms <span class="ent" style="cursor:inherit">subratllats</span> per veure'n el context dels apunts: autors, obres, llibres, institucions… Els noms de les opcions, i els que donarien la resposta, s'activen quan contestes.</p>
+<div class="score" id="score"></div>
+<div id="qs"></div>
+<div class="final" id="final"></div>
+<section class="q"><h2><span class="tag">Tema per desenvolupar</span><span id="essayq"></span></h2>
+<p class="sub">Posa exemples d'obres d'art de dins o de fora dels apunts.</p>
+<textarea placeholder="Escriu aquí el teu esquema o la teva resposta…"></textarea>
+<button class="main" id="show">Mostra els punts clau dels apunts</button>
+<ul class="keys" id="keys"></ul></section>
+</main>
+<div id="tip" role="tooltip"></div>
+<script type="application/json" id="d">{"qs": [{"sec": "Egipte faraònic", "q": ["On es troba l'origen de la idea que les imatges tenen funció performativa?"], "lock": [], "opts": [["En els papirs mèdics"], ["En els textos jeroglífics que es recitaven ritualment"], ["En les escultures dels temples"], ["En els dibuixos preparatoris"]], "ok": 1, "why": ""}, {"sec": "Antiguitat tardana i Edat Mitjana", "q": ["Què reivindicava ", ["Hugo de Sant Víctor", "Hugo de Sant Víctor"], "?"], "lock": ["Hugo de Sant Víctor"], "opts": [["La bellesa sensible"], ["L'ingenium"], ["El valor de les produccions artístiques per l'habilitat manual"], ["El valor intel·lectual del coneixement"]], "ok": 2, "why": ""}, {"sec": "Acadèmies i belles arts", "q": ["Quin era l'argument de ", ["Perrault", "Charles Perrault"], " a la querella?"], "lock": ["Charles Perrault"], "opts": [["L'art antic és insuperable"], ["Les belles arts són útils"], ["Els moderns poden aprofitar el coneixement acumulat i les novetats científiques"], ["Cal imitar els antics"]], "ok": 2, "why": ""}, {"sec": "Anàlisi formal", "q": ["Què és un motiu?"], "lock": [], "opts": [["La raó per fer una obra"], ["El tema iconogràfic"], ["El contorn exterior"], ["Una forma que forma part de la decoració"]], "ok": 3, "why": ""}, {"sec": "Índia", "q": ["Quina és la pregunta de partida de la teoria del rasa?"], "lock": [], "opts": [["Com les representacions visuals generen una experiència emocional"], ["Com representar el cos proporcionat"], ["Com classificar les arts"], ["Com imitar la natura"]], "ok": 0, "why": ""}, {"sec": "Què fa que una cosa sigui art", "q": [["Au Naturel", "Au Naturel"], ", de ", ["Sarah Lucas", "Sarah Lucas"], ", és l'exemple de quin element de ", ["Dutton", "Denis Dutton"], "?"], "lock": [], "opts": [["Focus especial"], ["Plaer estètic"], ["Representació"], ["Virtuosisme"]], "ok": 3, "why": ""}, {"sec": "Acadèmies i belles arts", "q": ["De qui són els ", ["Discursos", "Discursos"], " que cal tenir presents?"], "lock": ["Discursos"], "opts": [[["Levesque i Watelet", "Levesque i Watelet"]], [["Diderot i d'Alembert", "Diderot i d'Alembert"]], [["Charles Perrault", "Charles Perrault"]], [["Joshua Reynolds", "Joshua Reynolds"]]], "ok": 3, "why": "Dit per la profe: segur que surt a l'examen."}, {"sec": "Renaixement", "q": ["Per què ", ["Leonardo", "Leonardo da Vinci"], " considera que la pintura és una ciència?"], "lock": [], "opts": [["Perquè revela l'ordre diví"], ["Perquè imita la natura"], ["Perquè requereix matemàtiques, textures, anatomia i perspectiva"], ["Perquè és útil"]], "ok": 2, "why": ""}, {"sec": "Grècia i Roma", "q": ["Quina part de l'alçada mesura el cap en el ", ["Kanon de Policlet", "Kanon de Policlet"], "?"], "lock": ["Kanon de Policlet"], "opts": [["1/3"], ["1/18"], ["1/7"], ["1/8"]], "ok": 2, "why": ""}, {"sec": "Renaixement", "q": ["Qui va escriure ", ["I quattro libri dell'architettura", "I quattro libri dell'architettura"], "?"], "lock": ["I quattro libri dell'architettura"], "opts": [[["Giacomo da Vignola", "Giacomo da Vignola"]], [["Leon Battista Alberti", "Leon Battista Alberti"]], [["Andrea Palladio", "Andrea Palladio"]], [["Sebastiano Serlio", "Sebastiano Serlio"]]], "ok": 2, "why": ""}, {"sec": "Què fa que una cosa sigui art", "q": ["Com regulava l'acadèmia otomana els tallers?"], "lock": [], "opts": [["Fixava un cànon de set caps"], ["Signava les obres"], ["Establia els salaris i com s'agrupaven els especialistes"], ["Prohibia les imatges"]], "ok": 2, "why": ""}, {"sec": "Anàlisi iconogràfica i iconològica", "q": ["Què sosté ", ["Svetlana Alpers", "Svetlana Alpers"], "?"], "lock": ["Svetlana Alpers"], "opts": [["Que l'art és qualsevol producció"], ["Que interpretem les obres perquè formem part d'una cultura visual"], ["Que l'estil defineix un període"], ["Que la còpia canvia el cànon"]], "ok": 1, "why": ""}, {"sec": "Anàlisi formal", "q": ["Què és la textura?"], "lock": [], "opts": [["La direcció dels elements"], ["La repetició dels elements"], ["La diferència entre parts"], ["La qualitat que té la superfície de l'obra"]], "ok": 3, "why": ""}, {"sec": "Renaixement", "q": ["A l'", ["home de Vitruvi", "Home de Vitruvi"], ", què coincideix amb el centre del cercle quan l'home obre les cames?"], "lock": ["Home de Vitruvi"], "opts": [["El cap"], ["Les mans"], ["El melic"], ["El cor"]], "ok": 2, "why": ""}, {"sec": "Grècia i Roma", "q": ["Quina de les arts liberals de ", ["Varró", "Varró"], " NO és ni al Trivium ni al Quadrivium de ", ["Boeci", "Boeci"], "?"], "lock": ["Varró"], "opts": [["La medicina"], ["L'astronomia"], ["La dialèctica"], ["La música"]], "ok": 0, "why": ""}, {"sec": "Cultura de masses", "q": ["Per què és important l'apropiació?"], "lock": [], "opts": [["Perquè abarateix les obres"], ["Perquè elimina el mercat"], ["Perquè defineix l'estil"], ["Perquè complica el concepte d'autoria"]], "ok": 3, "why": ""}, {"sec": "Mercat, museu, cànon i exclusions", "q": ["Quan es matricula la primera dona a la ", ["Real Academia de San Fernando", "Real Academia de San Fernando"], " de Madrid?"], "lock": ["Real Academia de San Fernando"], "opts": [["El 1648"], ["El 1860"], ["El 1890"], ["El 1870"]], "ok": 3, "why": ""}, {"sec": "Egipte faraònic", "q": ["Amb què es relaciona l'estatus dels artistes egipcis?"], "lock": [], "opts": [["Amb ser sacerdots"], ["Amb pertànyer a un gremi"], ["Amb signar les obres"], ["Amb posseir un saber tècnic especialitzat"]], "ok": 3, "why": ""}, {"sec": "Antiguitat tardana i Edat Mitjana", "q": ["Quines arts formen el Trivium?"], "lock": [], "opts": [["Aritmètica, geometria i música"], ["Gramàtica, retòrica i dialèctica"], ["Història, poesia i filosofia moral"], ["Pintura, escultura i arquitectura"]], "ok": 1, "why": ""}, {"sec": "Què fa que una cosa sigui art", "q": ["Com s'anomenaven els tallers dels pintors otomans?"], "lock": [], "opts": [[["Ragamala", "Ragamala"]], [["Ehl-i hiref", "Ehl-i hiref"]], [["Nakkaşhane", "Nakkaşhane"]], [["Kitabkhana", "Kitabkhana"]]], "ok": 2, "why": ""}], "essay": {"q": ["Segons ", ["Dutton", "Denis Dutton"], ", com afecta la crítica a la idea que l'art és universal?"], "keys": [["Teoria transcultural: dotze elements presents a l'art de totes les cultures."], ["Crítica: capacitat de jutjar, interpretar i valorar."], [["Xie He", "Xie He"], ", ", ["Guhua pinlu", "Guhua pinlu"], " (s. V–VI): domini del pinzell, formes, colors, models."], ["Altres elements amb exemples no europeus: acadèmies Song, otomana i mogol."]]}, "gl": {"Andrea Palladio": {"t": "Persona", "n": "Andrea Palladio", "d": "I quattro libri dell'architettura."}, "Au Naturel": {"t": "Obra", "n": "Au Naturel", "d": "Obra de Sarah Lucas: un cogombre i un cubell en un sofà."}, "Boeci": {"t": "Persona", "n": "Boeci", "d": "A partir del s. VI anomena arts mecàniques les servils i divideix les liberals en Trivium i Quadrivium."}, "Charles Perrault": {"t": "Persona", "n": "Charles Perrault", "d": "Defensa els moderns a la querella. El segle de Lluís XIV (1687) i El gabinet de les belles arts (1690)."}, "Denis Dutton": {"t": "Persona", "n": "Denis Dutton", "d": "Teoria transcultural: 12 elements que, segons ell, apareixen a l'art de totes les cultures."}, "Diderot i d'Alembert": {"t": "Persona", "n": "Diderot i d'Alembert", "d": "Autors de l'Enciclopèdia."}, "Discursos": {"t": "Llibre / tractat", "n": "Discursos", "d": "Obra de Joshua Reynolds. Font que cal tenir present."}, "Ehl-i hiref": {"t": "Institució", "n": "Ehl-i hiref", "d": "Acadèmia imperial otomana (s. XV–XVI): controlava els tallers (nakkaşhane), els salaris i com s'agrupaven els especialistes."}, "Giacomo da Vignola": {"t": "Persona", "n": "Giacomo da Vignola", "d": "Regola delli cinque ordini d'architettura."}, "Guhua pinlu": {"t": "Llibre / tractat", "n": "Guhua pinlu", "d": "Tractat de Xie He (Xina, s. V–VI): Registre de la classificació dels pintors antics."}, "Home de Vitruvi": {"t": "Obra", "n": "Home de Vitruvi", "d": "Dibuix de Leonardo (cap al 1490): l'home fa vuit caps; el melic és el centre del cercle."}, "Hugo de Sant Víctor": {"t": "Persona", "n": "Hugo de Sant Víctor", "d": "Monjo i teòleg; els apunts el situen al s. XIII (per comprovar). Valorava les obres per l'habilitat manual."}, "I quattro libri dell'architettura": {"t": "Llibre / tractat", "n": "I quattro libri dell'architettura", "d": "Tractat d'arquitectura d'Andrea Palladio."}, "Joshua Reynolds": {"t": "Persona", "n": "Joshua Reynolds", "d": "Discursos. A classe: «segur que surt a l'examen»."}, "Kanon de Policlet": {"t": "Llibre / tractat", "n": "Kanon de Policlet", "d": "Sistema de proporcions humanes de Policlet: symmetria; el cap fa 1/7 de l'alçada. No s'ha conservat: el coneixem per Galè i pel Dorífor."}, "Kitabkhana": {"t": "Institució", "n": "Kitabkhana", "d": "Acadèmia de pintura de l'Índia mogol (s. XVI–XVII). Tenia 150 artistes."}, "Leon Battista Alberti": {"t": "Persona", "n": "Leon Battista Alberti", "d": "Sobre la pintura (la pintura té valor intel·lectual) i De re aedificatoria."}, "Leonardo da Vinci": {"t": "Persona", "n": "Leonardo da Vinci", "d": "3a etapa de Vasari. Tractat de la pintura (la pintura és una ciència), l'Home de Vitruvi i la Gioconda."}, "Levesque i Watelet": {"t": "Persona", "n": "Levesque i Watelet", "d": "Van publicar l'Enciclopèdia metòdica de les belles arts."}, "Nakkaşhane": {"t": "Institució", "n": "Nakkaşhane", "d": "Els tallers dels pintors otomans, controlats per l'ehl-i hiref."}, "Ragamala": {"t": "Gènere", "n": "Ragamala", "d": "Gènere de pintura de l'Índia: «garlanda de ragues (melodies)». Pinta melodies codificades en forma d'emoció."}, "Real Academia de San Fernando": {"t": "Institució", "n": "Real Academia de San Fernando", "d": "Madrid. La primera dona s'hi matricula el 1870."}, "Sarah Lucas": {"t": "Persona", "n": "Sarah Lucas", "d": "Artista. Au Naturel: el cogombre i el cubell en un sofà."}, "Sebastiano Serlio": {"t": "Persona", "n": "Sebastiano Serlio", "d": "Tutte l'opere d'architettura et prospettiva."}, "Svetlana Alpers": {"t": "Persona", "n": "Svetlana Alpers", "d": "Interpretem les obres perquè formem part d'una cultura visual més àmplia."}, "Varró": {"t": "Persona", "n": "Varró", "d": "Marco Varró, filòsof romà contemporani de Posidoni. Inclou nou arts liberals, entre elles la medicina i l'arquitectura."}, "Xie He": {"t": "Persona", "n": "Xie He", "d": "Xina, segles V–VI. Va escriure el Guhua pinlu, un sistema crític amb criteris per classificar els pintors."}}}</script>
+<script>
+const D=JSON.parse(document.getElementById('d').textContent);
+let done=0,good=0;const total=D.qs.length;
+const sc=document.getElementById('score'),fin=document.getElementById('final');
+function upd(){sc.textContent=`Encerts: ${good} / ${done} contestades (de ${total})`;
+ if(done===total){fin.textContent=`Resultat: ${good} de ${total} (${Math.round(good*10/total*10)/10} sobre 10). El test no resta.`}}
+// Context on hover (or tap) for the named entities. Entities that would give the answer away stay off until you answer.
+const tip=document.getElementById('tip');let pinned=null;
+function showTip(el){const g=D.gl[el.dataset.k];tip.replaceChildren();
+ const t=document.createElement('div');t.className='tt';t.textContent=g.t;const b=document.createElement('b');b.textContent=g.n;
+ const d=document.createElement('div');d.textContent=g.d;tip.append(t,b,d);tip.style.display='block';
+ const r=el.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
+ tip.style.left=Math.max(8,Math.min(r.left,innerWidth-w-8))+'px';
+ tip.style.top=(r.bottom+6+h>innerHeight-8?Math.max(8,r.top-h-6):r.bottom+6)+'px';}
+function hideTip(){tip.style.display='none';pinned=null;}
+document.addEventListener('mouseover',e=>{const el=e.target.closest('.ent:not(.off)');if(el)showTip(el);});
+document.addEventListener('mouseout',e=>{if(e.target.closest('.ent')&&!pinned)tip.style.display='none';});
+document.addEventListener('click',e=>{const el=e.target.closest('.ent:not(.off)');if(el){showTip(el);pinned=el;}else hideTip();});
+addEventListener('scroll',hideTip,{passive:true});
+function render(parent,segs,off){segs.forEach(s=>{if(typeof s==='string'){parent.append(s);return;}
+ const el=document.createElement('span');el.className='ent'+(off(s[1])?' off':'');el.dataset.k=s[1];el.textContent=s[0];parent.append(el);});}
+const plain=segs=>segs.map(s=>typeof s==='string'?s:s[0]).join('');
+const list=document.getElementById('qs');
+D.qs.forEach((x,n)=>{
+ const box=document.createElement('section');box.className='q';
+ const h=document.createElement('h2');const t=document.createElement('span');t.className='tag';t.textContent=`${n+1}. ${x.sec}`;
+ h.append(t);render(h,x.q,k=>x.lock.includes(k));box.append(h);
+ const fb=document.createElement('div');let answered=false;
+ const btns=x.opts.map((o,i)=>{const b=document.createElement('button');b.className='opt';b.append(`${'abcd'[i]}) `);render(b,o,()=>true);
+  b.onclick=()=>{if(answered)return;answered=true;btns.forEach(z=>z.classList.add('done'));done++;
+   box.querySelectorAll('.ent.off').forEach(z=>z.classList.remove('off'));
+   if(i===x.ok){good++;b.classList.add('ok');fb.className='fb ok';fb.textContent='Correcte!';}
+   else{b.classList.add('ko');btns[x.ok].classList.add('ok');fb.className='fb ko';fb.textContent=`Incorrecte. La correcta era la ${'abcd'[x.ok]}) ${plain(x.opts[x.ok])}`;}
+   if(x.why){const w=document.createElement('div');w.className='why';w.textContent=x.why;fb.append(w);}
+   upd();};box.append(b);return b;});
+ box.append(fb);list.append(box);});
+render(document.getElementById('essayq'),D.essay.q,()=>false);
+const ul=document.getElementById('keys');D.essay.keys.forEach(k=>{const li=document.createElement('li');render(li,k,()=>false);ul.append(li);});
+document.getElementById('show').onclick=e=>{ul.style.display='block';e.target.remove();};
+upd();
+</script>
+</body></html>
